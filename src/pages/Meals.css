@@ -1,0 +1,165 @@
+.meals-page {
+  padding: 40px 5%;
+  background: #fafafa;
+  font-family: 'Poppins', sans-serif;
+}
+
+.meals-hero {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.meals-hero h1 {
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.meals-hero p {
+  color: #666;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.filters input,
+.filters select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.availability-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.meal-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.meal-card:hover {
+  transform: translateY(-5px);
+}
+
+.meal-image {
+  position: relative;
+}
+
+.meal-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.unavailable {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(255, 0, 0, 0.8);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+}
+
+.meal-info {
+  padding: 15px;
+}
+
+.meal-info h3 {
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.meal-info p {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.meal-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.meal-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.price {
+  font-weight: bold;
+  color: #111;
+}
+
+.order-btn {
+  background: #ff4b2b;
+  border: none;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.order-btn:hover {
+  background: #ff3a1a;
+}
+
+.no-results {
+  text-align: center;
+  color: #666;
+  font-size: 1.1rem;
+  padding: 2rem;
+}
+
+
+.order-btn,
+.btn-primary,
+.signin-btn {
+  background-color: #ff7a00; 
+  padding: 10px 16px;
+  border: none;
+  border-radius: 20px; 
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+/* Hover effect */
+.order-btn:hover,
+.btn-primary:hover,
+.signin-btn:hover {
+  background-color: #e56e00; 
+}
+
+/* Disabled button */
+.order-btn.disabled {
+  background-color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+
+.signin-btn {
+  text-decoration: none;
+  display: inline-block;
+}
