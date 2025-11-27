@@ -72,3 +72,4 @@ export default defineConfig([
 ])
 ```
 # restaurantmngt-frontend
+# restaurantmngt-frontend
